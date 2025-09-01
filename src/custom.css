@@ -1,0 +1,4 @@
+/* Tailwind base (if using Vite + Tailwind, this is just extra styling) */
+body {
+    cursor: none; /* Hide the default cursor */
+}

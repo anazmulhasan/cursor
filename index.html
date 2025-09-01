@@ -6,22 +6,42 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <link rel="stylesheet" href="src/style.css">
+    <link rel="stylesheet" href="src/custom.css">
 </head>
 
 <body>
-
-
-    <!-- before work by tailwind css you have to run this link first this👉("npm install tailwindcss @tailwindcss/cli") seconde this👉 ("npx @tailwindcss/cli -i ./src/input.css -o ./src/output.css --watch") -->
-    <div class="bg-red-500 container">
-        <h1 class="text-amber-300">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ipsa, voluptates.</h1>
+    <!-- before work by tailwind css you have to run this link first this👉("npm install tailwindcss @tailwindcss/cli") seconde this👉 ("npx @tailwindcss/cli -i ./input.css -o ./src/style.css --watch") -->
+    <div id="custom-cursor"
+        class="w-6 h-6 bg-purple-500 rounded-full pointer-events-none fixed top-0 left-0 transform -translate-x-1/2 -translate-y-1/2 transition-transform duration-75 ease-out">
     </div>
 
-    <div>
-        <h1 class="text-2xl text-red-500">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Ullam, tenetur. i am
-            a mantal anwar bro ia also</h1>
-        a mantal anwar bro ia also</h1>
-    </div>
+    <!-- Content -->
+    <header class="bg-gray-900 text-white p-6 text-center">
+        <h1 class="text-3xl font-bold">Welcome to My Portfolio</h1>
+        <p class="mt-2 text-gray-300">Hover around and see the custom cursor in action!</p>
+    </header>
 
+    <main class="p-8">
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-6 mt-6">
+            <div
+                class="p-6 bg-white rounded-lg shadow-lg hover:bg-gradient-to-r from-purple-500 to-pink-500 hover:text-white transition-all duration-300 ease-in-out text-center">
+                HTML</div>
+            <div
+                class="p-6 bg-white rounded-lg shadow-lg hover:bg-gradient-to-r from-purple-500 to-pink-500 hover:text-white transition-all duration-300 ease-in-out text-center">
+                CSS</div>
+            <div
+                class="p-6 bg-white rounded-lg shadow-lg hover:bg-gradient-to-r from-purple-500 to-pink-500 hover:text-white transition-all duration-300 ease-in-out text-center">
+                JavaScript</div>
+            <div
+                class="p-6 bg-white rounded-lg shadow-lg hover:bg-gradient-to-r from-purple-500 to-pink-500 hover:text-white transition-all duration-300 ease-in-out text-center">
+                React</div>
+        </div>
+    </main>
+
+    <footer class="bg-gray-900 text-white text-center w-full h-[300px] py-6 mt-12">
+        <p>© 2025 Your Name | All Rights Reserved</p>
+    </footer>
+    <script src="src/custom.js"></script>
 </body>
 
 </html>
